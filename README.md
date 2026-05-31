@@ -48,6 +48,9 @@ No daemons, no background processes, no telemetry.
 
 ---
 
+<img width="577" height="48" alt="image" src="https://github.com/user-attachments/assets/2a21650d-d359-4979-9aff-c6d538022cdc" />
+
+---
 ## Customization
 
 ### Accent color
