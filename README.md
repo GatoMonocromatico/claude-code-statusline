@@ -48,7 +48,7 @@ No daemons, no background processes, no telemetry.
 
 ---
 
-<img width="578" height="40" alt="image" src="https://github.com/user-attachments/assets/d7b17dd6-1cdf-4b1d-8060-d1c8a6793826" />
+<img width="578" height="43" alt="image" src="https://github.com/user-attachments/assets/412e51ad-2c39-485f-9f73-74ec3c862780" />
 
 ---
 ## Customization
